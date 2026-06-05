@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ExpressionLibrary/ExpressionLibrary.csproj" />
+  <Project Path="Lab7Console/Lab7Console.csproj" />
+</Solution>
